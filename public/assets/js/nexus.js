@@ -492,6 +492,8 @@ $(function () {
   /* ── Live search via AJAX ── */
   $searchInput.on('input', function () {
     const q = $(this).val().trim();
+    $clearSearch.toggleClass('show', q.length > 0);
+
     if (!q) {
       $filterTabs.find('[data-filter="' + activeFilter + '"]').trigger('click');
       return;
@@ -551,6 +553,10 @@ $(function () {
   window.addEventListener('beforeunload', function () {
     // navigator.sendBeacon is reliable for firing a request just before page close
     navigator.sendBeacon('/api/shutdown');
+  });
+
+});
+ator.sendBeacon('/api/shutdown');
   });
 
 });

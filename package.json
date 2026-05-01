@@ -1,6 +1,6 @@
 {
   "name": "nexus-educational-os",
-  "version": "0.1",
+  "version": "0.2",
   "description": "NEXUS Educational OS — Cyberpunk Dashboard by Vathanankbotra Dos",
   "main": "server.js",
   "scripts": {

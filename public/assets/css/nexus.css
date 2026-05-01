@@ -31,3 +31,38 @@ body {
 }
 
 /* ... (rest of nexus.css) ... */
+
+/* ── Clear Search Button ── */
+.clear-search-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--cyan);
+  font-size: 1.4rem;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  opacity: 0;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  z-index: 10;
+}
+
+.clear-search-btn.show {
+  opacity: 0.6;
+  pointer-events: auto;
+}
+
+.clear-search-btn:hover {
+  opacity: 1;
+  text-shadow: var(--glow-md);
+  transform: translateY(-50%) scale(1.1);
+}
+
