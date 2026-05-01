@@ -1,0 +1,33 @@
+/* ── NEXUS OS GLOBAL STYLES ── */
+:root {
+  --bg-deep: #050505;
+  --bg-panel: rgba(10, 15, 20, 0.85);
+  --cyan: #00ffff;
+  --cyan-glow: rgba(0, 255, 255, 0.5);
+  --cyan-border: rgba(0, 255, 255, 0.2);
+  --text-main: #e0faff;
+  --text-muted: #88a0a8;
+  --glow-sm: 0 0 10px var(--cyan-glow);
+  --glow-md: 0 0 20px var(--cyan-glow);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; cursor: none !important; }
+
+body {
+  background: var(--bg-deep);
+  color: var(--text-main);
+  font-family: 'Rajdhani', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Rain Canvas */
+#rain-canvas {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.15;
+}
+
+/* ... (rest of nexus.css) ... */

@@ -1,0 +1,615 @@
+{
+  "meta": {
+    "version": "2.1.0",
+    "build": "2025.01.1",
+    "founder": "Vathanankbotra Dos",
+    "domains": 6,
+    "total_courses": 14,
+    "total_modules": 80
+  },
+  "domains": [
+    {
+      "id": "foundations",
+      "label": "01 · FOUNDATIONS",
+      "symbol": "◈ 01   FOUNDATIONS   ◈"
+    },
+    {
+      "id": "data-science",
+      "label": "02 · DATA SCIENCE",
+      "symbol": "◈ 02   DATA SCIENCE   ◈"
+    },
+    {
+      "id": "ml-core",
+      "label": "03 · ML CORE",
+      "symbol": "◈ 03   MACHINE LEARNING CORE   ◈"
+    },
+    {
+      "id": "deep-learning",
+      "label": "04 · DEEP LEARNING",
+      "symbol": "◈ 04   DEEP LEARNING   ◈"
+    },
+    {
+      "id": "cybersecurity",
+      "label": "05 · CYBERSECURITY",
+      "symbol": "◈ 05   CYBERSECURITY   ◈"
+    },
+    {
+      "id": "web-dev",
+      "label": "06 · WEB DEV",
+      "symbol": "◈ 06   WEB DEVELOPMENT   ◈"
+    }
+  ],
+  "courses": [
+    {
+      "id": "NEXUS/FOUND/MATH-001",
+      "tag": "01-A · FOUNDATIONS",
+      "title": "MATH FOR AI",
+      "category": "foundations",
+      "accent": "#00FFFF",
+      "icon_glow": "rgba(0,255,255,0.4)",
+      "icon_type": "math",
+      "progress": 72,
+      "pills": ["LINEAR ALGEBRA", "CALCULUS", "BACKPROP MATH"],
+      "desc": "Linear algebra, calculus and statistical theory powering every AI system — from gradient descent to backpropagation engines.",
+      "modules": [
+        {
+          "title": "CORE FILES",
+          "lessons": [
+            { "name": "Linear Algebra Foundations", "ext": "pdf", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/linear-algebra-for-ml/", "color": "#2F8D46" },
+              { "label": "W3S", "url": "https://www.w3schools.com/python/numpy_intro.asp", "color": "#04AA6D" }
+            ]},
+            { "name": "Calculus for Backpropagation", "ext": "ipynb", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/chain-rule-in-calculus-for-machine-learning/", "color": "#2F8D46" }
+            ]}
+          ]
+        },
+        {
+          "title": "KEY TOPICS",
+          "lessons": [
+            { "name": "Vectors, Matrices & Tensors", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/matrices/", "color": "#2F8D46" },
+              { "label": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Matrix_math_for_the_web", "color": "#FF9500" }
+            ]},
+            { "name": "Eigenvalues & Eigenvectors", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/eigenvalues-and-eigenvectors/", "color": "#2F8D46" }
+            ]},
+            { "name": "Partial Derivatives & Gradients", "links": [
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/the-mathematics-of-machine-learning/", "color": "#0A0A23" }
+            ]},
+            { "name": "Chain Rule for Neural Nets", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/backpropagation-in-neural-network/", "color": "#2F8D46" }
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NEXUS/FOUND/PY-002",
+      "tag": "01-B · FOUNDATIONS",
+      "title": "CORE PYTHON APPLICATIONS",
+      "category": "foundations",
+      "accent": "#00FF88",
+      "icon_glow": "rgba(0,255,136,0.4)",
+      "icon_type": "python",
+      "progress": 85,
+      "pills": ["ADV OOP", "AUTOMATION", "PATTERNS"],
+      "desc": "Advanced OOP paradigms, automation scripting and Pythonic engineering patterns for real-world AI development workflows.",
+      "modules": [
+        {
+          "title": "ADVANCED OOP CONCEPTS",
+          "lessons": [
+            { "name": "Metaclasses & Descriptors", "ext": "py", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/metaprogramming-with-metaclasses-in-python/", "color": "#2F8D46" },
+              { "label": "W3S", "url": "https://www.w3schools.com/python/python_classes.asp", "color": "#04AA6D" }
+            ]},
+            { "name": "Abstract Base Classes & Protocols", "ext": "py", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/abstract-classes-in-python/", "color": "#2F8D46" }
+            ]},
+            { "name": "Design Patterns: Factory, Observer", "ext": "dir", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/python-design-patterns/", "color": "#2F8D46" },
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/design-patterns-in-python/", "color": "#0A0A23" }
+            ]},
+            { "name": "Decorators & Context Managers", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/decorators-in-python/", "color": "#2F8D46" },
+              { "label": "W3S", "url": "https://www.w3schools.com/python/python_decorators.asp", "color": "#04AA6D" }
+            ]}
+          ]
+        },
+        {
+          "title": "AUTOMATION SCRIPTS",
+          "lessons": [
+            { "name": "File System Automation", "ext": "py", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/python-os-module/", "color": "#2F8D46" }
+            ]},
+            { "name": "API Integration Scripts", "ext": "py", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/python-requests-library/", "color": "#2F8D46" },
+              { "label": "W3S", "url": "https://www.w3schools.com/python/module_requests.asp", "color": "#04AA6D" }
+            ]},
+            { "name": "Task Scheduling & Cron Ops", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/python-schedule-library/", "color": "#2F8D46" }
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NEXUS/FOUND/LNX-003",
+      "tag": "01-C · FOUNDATIONS",
+      "title": "CORE LINUX COMMANDS",
+      "category": "foundations",
+      "accent": "#FFE600",
+      "icon_glow": "rgba(255,230,0,0.4)",
+      "icon_type": "linux",
+      "progress": 60,
+      "pills": ["SHELL SCRIPTING", "SYS ADMIN", "NETWORKING"],
+      "desc": "Shell scripting mastery, process management, and system administration to operate at the root level of any AI infrastructure.",
+      "modules": [
+        {
+          "title": "SHELL SCRIPTING",
+          "lessons": [
+            { "name": "Bash Fundamentals & Variables", "ext": "sh", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/bash-scripting-introduction-to-bash-and-bash-scripting/", "color": "#2F8D46" },
+              { "label": "W3S", "url": "https://www.w3schools.io/terminal/bash-tutorials/", "color": "#04AA6D" }
+            ]},
+            { "name": "Process & Job Management", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/processes-in-linux-unix/", "color": "#2F8D46" }
+            ]},
+            { "name": "File Permissions & Ownership", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/linux-file-permissions/", "color": "#2F8D46" }
+            ]},
+            { "name": "Cron Jobs & Scheduling", "links": [
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/cron-jobs-in-linux/", "color": "#0A0A23" }
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NEXUS/DS/ML-001",
+      "tag": "02-A · DATA SCIENCE",
+      "title": "ML WITH PYTHON",
+      "category": "data-science",
+      "accent": "#00FFFF",
+      "icon_glow": "rgba(0,255,255,0.4)",
+      "icon_type": "ml",
+      "progress": 78,
+      "pills": ["NUMPY", "PANDAS", "SKLEARN"],
+      "desc": "Statistical learning from first principles using NumPy, Pandas and scikit-learn — full model lifecycle from EDA to deployment.",
+      "modules": [
+        {
+          "title": "NUMPY & PANDAS",
+          "lessons": [
+            { "name": "NumPy Arrays & Broadcasting", "ext": "ipynb", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/numpy-tutorial/", "color": "#2F8D46" },
+              { "label": "W3S", "url": "https://www.w3schools.com/python/numpy/default.asp", "color": "#04AA6D" }
+            ]},
+            { "name": "Pandas DataFrames & GroupBy", "ext": "ipynb", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/pandas-tutorial/", "color": "#2F8D46" },
+              { "label": "W3S", "url": "https://www.w3schools.com/python/pandas/default.asp", "color": "#04AA6D" }
+            ]},
+            { "name": "Matplotlib & Seaborn Viz", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/matplotlib-tutorial/", "color": "#2F8D46" },
+              { "label": "W3S", "url": "https://www.w3schools.com/python/matplotlib_intro.asp", "color": "#04AA6D" }
+            ]}
+          ]
+        },
+        {
+          "title": "SKLEARN PIPELINE",
+          "lessons": [
+            { "name": "Regression & Classification Models", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/supervised-machine-learning/", "color": "#2F8D46" }
+            ]},
+            { "name": "Cross-Validation & Grid Search", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/cross-validation-machine-learning/", "color": "#2F8D46" },
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/what-is-cross-validation-in-machine-learning-how-to-do-it-with-scikit-learn/", "color": "#0A0A23" }
+            ]},
+            { "name": "Feature Engineering & Selection", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/feature-engineering-in-machine-learning/", "color": "#2F8D46" }
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NEXUS/DS/DA-002",
+      "tag": "02-B · DATA SCIENCE",
+      "title": "DATA ANALYST FOR BEGINNERS",
+      "category": "data-science",
+      "accent": "#6A5AFF",
+      "icon_glow": "rgba(106,90,255,0.4)",
+      "icon_type": "analyst",
+      "progress": 65,
+      "pills": ["SQL", "TABLEAU", "EXCEL"],
+      "desc": "SQL querying, Tableau workflow design and business intelligence pipelines — from spreadsheet to stakeholder dashboard.",
+      "modules": [
+        {
+          "title": "SQL FOR DATA SCIENCE",
+          "lessons": [
+            { "name": "Advanced JOINs & Subqueries", "ext": "sql", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/sql-join/", "color": "#2F8D46" },
+              { "label": "W3S", "url": "https://www.w3schools.com/sql/sql_join.asp", "color": "#04AA6D" }
+            ]},
+            { "name": "Window Functions & CTEs", "ext": "sql", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/window-functions-in-sql/", "color": "#2F8D46" },
+              { "label": "W3S", "url": "https://www.w3schools.com/sql/sql_with.asp", "color": "#04AA6D" }
+            ]},
+            { "name": "Query Optimization & Indexing", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/sql-query-optimization-techniques/", "color": "#2F8D46" }
+            ]}
+          ]
+        },
+        {
+          "title": "TABLEAU VISUALIZATION",
+          "lessons": [
+            { "name": "Dashboard Design Patterns", "ext": "dir", "links": [
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/tableau-for-beginners/", "color": "#0A0A23" }
+            ]},
+            { "name": "Calculated Fields & LOD Expressions", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/tableau-tutorial/", "color": "#2F8D46" }
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NEXUS/DS/AGILE-003",
+      "tag": "02-C · DATA SCIENCE",
+      "title": "AGILE WITH DATA SCIENCE",
+      "category": "data-science",
+      "accent": "#FF8C00",
+      "icon_glow": "rgba(255,140,0,0.4)",
+      "icon_type": "agile",
+      "progress": 50,
+      "pills": ["SCRUM", "SPRINTS", "JIRA"],
+      "desc": "Scrum frameworks adapted for ML project sprints — backlog grooming, velocity tracking, and iterative model delivery.",
+      "modules": [
+        {
+          "title": "SCRUM FOR ML PROJECTS",
+          "lessons": [
+            { "name": "Scrum Fundamentals for ML Teams", "ext": "dir", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/scrum-methodology/", "color": "#2F8D46" },
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/agile-scrum-methodology/", "color": "#0A0A23" }
+            ]},
+            { "name": "Sprint Planning for Data Teams", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/sprint-planning-in-scrum/", "color": "#2F8D46" }
+            ]},
+            { "name": "Model Versioning & Retrospectives", "links": [
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/agile-methods-and-methodology/", "color": "#0A0A23" }
+            ]},
+            { "name": "Definition of Done for ML", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/what-is-mlops-machine-learning-operations/", "color": "#2F8D46" }
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NEXUS/ML/ENG-001",
+      "tag": "03-A · ML CORE",
+      "title": "ML ENGINEERING",
+      "category": "ml-core",
+      "accent": "#FF00FF",
+      "icon_glow": "rgba(255,0,255,0.35)",
+      "icon_type": "mleng",
+      "progress": 70,
+      "pills": ["DOCKER", "PIPELINES", "MLOPS"],
+      "desc": "Production ML pipelines, Docker-containerized model deployment and optimization at scale — from notebook to inference server.",
+      "modules": [
+        {
+          "title": "MLOPS PIPELINE",
+          "lessons": [
+            { "name": "Docker for ML Workflows", "ext": "sh", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/docker-tutorial/", "color": "#2F8D46" },
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/the-docker-handbook/", "color": "#0A0A23" }
+            ]},
+            { "name": "FastAPI Model Serving", "ext": "py", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/fastapi-tutorial/", "color": "#2F8D46" },
+              { "label": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview", "color": "#FF9500" }
+            ]},
+            { "name": "CI/CD for Model Deployment", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/ci-cd-pipeline/", "color": "#2F8D46" }
+            ]},
+            { "name": "Monitoring & Drift Detection", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/machine-learning-model-monitoring/", "color": "#2F8D46" }
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NEXUS/ML/ALG-002",
+      "tag": "03-B · ML CORE",
+      "title": "ML ALGORITHMS DEEP DIVE",
+      "category": "ml-core",
+      "accent": "#FF2244",
+      "icon_glow": "rgba(255,34,68,0.35)",
+      "icon_type": "algorithms",
+      "progress": 63,
+      "pills": ["CLASSIFICATION", "CLUSTERING", "ENSEMBLE"],
+      "desc": "Decision trees to XGBoost, k-means to DBSCAN — mathematical intuition and practical implementation of core ML algorithms.",
+      "modules": [
+        {
+          "title": "SUPERVISED ALGORITHMS",
+          "lessons": [
+            { "name": "Decision Trees & Random Forests", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/decision-tree/", "color": "#2F8D46" },
+              { "label": "W3S", "url": "https://www.w3schools.com/python/python_ml_decision_tree.asp", "color": "#04AA6D" }
+            ]},
+            { "name": "SVM & Kernel Methods", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/support-vector-machine-algorithm/", "color": "#2F8D46" }
+            ]},
+            { "name": "XGBoost & Gradient Boosting", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/xgboost/", "color": "#2F8D46" },
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/the-xgboost-algorithm/", "color": "#0A0A23" }
+            ]}
+          ]
+        },
+        {
+          "title": "UNSUPERVISED ALGORITHMS",
+          "lessons": [
+            { "name": "K-Means & DBSCAN Clustering", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/k-means-clustering-introduction/", "color": "#2F8D46" },
+              { "label": "W3S", "url": "https://www.w3schools.com/python/python_ml_k-means.asp", "color": "#04AA6D" }
+            ]},
+            { "name": "PCA & Dimensionality Reduction", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/principal-component-analysis-pca/", "color": "#2F8D46" }
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NEXUS/DL/ARCH-001",
+      "tag": "04-A · DEEP LEARNING",
+      "title": "NEURAL NETWORK ARCHITECTURES",
+      "category": "deep-learning",
+      "accent": "#00FFFF",
+      "icon_glow": "rgba(0,255,255,0.4)",
+      "icon_type": "neural",
+      "progress": 55,
+      "pills": ["CNN", "RNN", "TRANSFORMERS"],
+      "desc": "From perceptrons to transformer attention — implementing and training modern neural architectures from scratch with PyTorch.",
+      "modules": [
+        {
+          "title": "FOUNDATIONAL ARCHITECTURES",
+          "lessons": [
+            { "name": "Feedforward Networks & Backprop", "ext": "ipynb", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/feedforward-neural-networks/", "color": "#2F8D46" },
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/deep-learning-crash-course-learn-the-key-concepts/", "color": "#0A0A23" }
+            ]},
+            { "name": "Convolutional Neural Networks", "ext": "py", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/convolutional-neural-network-cnn-in-machine-learning/", "color": "#2F8D46" },
+              { "label": "W3S", "url": "https://www.w3schools.com/ai/ai_convolutional_neural_networks.asp", "color": "#04AA6D" }
+            ]},
+            { "name": "RNN, LSTM & GRU", "ext": "ipynb", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/recurrent-neural-networks-explanation/", "color": "#2F8D46" }
+            ]},
+            { "name": "Transformer & Self-Attention", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/self-attention-in-nlp/", "color": "#2F8D46" },
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/the-ultimate-guide-to-transformers/", "color": "#0A0A23" }
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NEXUS/DL/GEN-002",
+      "tag": "04-B · DEEP LEARNING",
+      "title": "GENERATIVE AI & LLMs",
+      "category": "deep-learning",
+      "accent": "#FF00FF",
+      "icon_glow": "rgba(255,0,255,0.35)",
+      "icon_type": "genai",
+      "progress": 42,
+      "pills": ["LLMs", "DIFFUSION", "FINETUNING"],
+      "desc": "GANs, VAEs, diffusion models and LLM fine-tuning — build generative systems from stable diffusion to GPT-style inference.",
+      "modules": [
+        {
+          "title": "GENERATIVE MODELS",
+          "lessons": [
+            { "name": "GANs: Theory & Training Stability", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/generative-adversarial-network-gan/", "color": "#2F8D46" },
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/an-intuitive-introduction-to-generative-adversarial-networks-gans-63e52d3d3904/", "color": "#0A0A23" }
+            ]},
+            { "name": "Diffusion Models Deep Dive", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/stable-diffusion/", "color": "#2F8D46" }
+            ]},
+            { "name": "LoRA & PEFT Fine-tuning", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/fine-tuning-large-language-models/", "color": "#2F8D46" },
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/how-to-fine-tune-llms/", "color": "#0A0A23" }
+            ]},
+            { "name": "Prompt Engineering Patterns", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/prompt-engineering/", "color": "#2F8D46" },
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/prompt-engineering-guide/", "color": "#0A0A23" }
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NEXUS/SEC/CORE-001",
+      "tag": "05-A · CYBERSECURITY",
+      "title": "ETHICAL HACKING FUNDAMENTALS",
+      "category": "cybersecurity",
+      "accent": "#FF2244",
+      "icon_glow": "rgba(255,34,68,0.35)",
+      "icon_type": "security",
+      "progress": 48,
+      "pills": ["PENTEST", "OSINT", "FORENSICS"],
+      "desc": "Penetration testing methodology, OSINT reconnaissance, and forensic analysis across network, web and system attack vectors.",
+      "modules": [
+        {
+          "title": "RECON & OSINT",
+          "lessons": [
+            { "name": "Network Scanning with Nmap", "ext": "sh", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/nmap-command-in-linux-with-examples/", "color": "#2F8D46" }
+            ]},
+            { "name": "Web Vulnerability Assessment", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/web-application-security/", "color": "#2F8D46" },
+              { "label": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Web/Security", "color": "#FF9500" }
+            ]},
+            { "name": "OSINT Techniques & Tools", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/osint-tools/", "color": "#2F8D46" }
+            ]},
+            { "name": "CTF Writeups & Practice", "links": [
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/capture-the-flag-for-beginners/", "color": "#0A0A23" }
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NEXUS/WEB/FULLSTACK-001",
+      "tag": "06-A · WEB DEVELOPMENT",
+      "title": "FULL-STACK WEB DEVELOPMENT",
+      "category": "web-dev",
+      "accent": "#FFE600",
+      "icon_glow": "rgba(255,230,0,0.4)",
+      "icon_type": "web",
+      "progress": 80,
+      "pills": ["HTML/CSS", "JAVASCRIPT", "NODE.JS"],
+      "desc": "End-to-end web engineering from semantic HTML to RESTful APIs — building production systems with modern JavaScript ecosystems.",
+      "modules": [
+        {
+          "title": "FRONTEND CORE",
+          "lessons": [
+            { "name": "Semantic HTML5 & Accessibility", "ext": "html", "links": [
+              { "label": "W3S", "url": "https://www.w3schools.com/html/default.asp", "color": "#04AA6D" },
+              { "label": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Web/HTML", "color": "#FF9500" }
+            ]},
+            { "name": "CSS Grid, Flexbox & Variables", "ext": "css", "links": [
+              { "label": "W3S", "url": "https://www.w3schools.com/css/default.asp", "color": "#04AA6D" },
+              { "label": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Web/CSS", "color": "#FF9500" },
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/css-tutorial/", "color": "#2F8D46" }
+            ]},
+            { "name": "JavaScript ES6+ Patterns", "ext": "js", "links": [
+              { "label": "W3S", "url": "https://www.w3schools.com/js/default.asp", "color": "#04AA6D" },
+              { "label": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript", "color": "#FF9500" },
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/javascript-tutorial/", "color": "#2F8D46" }
+            ]}
+          ]
+        },
+        {
+          "title": "BACKEND WITH NODE.JS",
+          "lessons": [
+            { "name": "Express.js REST API Design", "ext": "js", "links": [
+              { "label": "W3S", "url": "https://www.w3schools.com/nodejs/default.asp", "color": "#04AA6D" },
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/express-js/", "color": "#2F8D46" }
+            ]},
+            { "name": "JWT Auth & Session Management", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/json-web-token/", "color": "#2F8D46" },
+              { "label": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Authentication", "color": "#FF9500" }
+            ]},
+            { "name": "Async/Await & Promise Patterns", "links": [
+              { "label": "W3S", "url": "https://www.w3schools.com/js/js_async.asp", "color": "#04AA6D" },
+              { "label": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function", "color": "#FF9500" },
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/async-await-function-in-javascript/", "color": "#2F8D46" }
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NEXUS/WEB/REACT-002",
+      "tag": "06-B · WEB DEVELOPMENT",
+      "title": "REACT & MODERN FRONTEND",
+      "category": "web-dev",
+      "accent": "#00FFFF",
+      "icon_glow": "rgba(0,255,255,0.4)",
+      "icon_type": "react",
+      "progress": 74,
+      "pills": ["REACT", "REDUX", "NEXT.JS"],
+      "desc": "Component architecture, hooks ecosystem, state management patterns and full SSR/SSG with Next.js for production React apps.",
+      "modules": [
+        {
+          "title": "REACT CORE",
+          "lessons": [
+            { "name": "Hooks: useState, useEffect, useRef", "links": [
+              { "label": "W3S", "url": "https://www.w3schools.com/react/default.asp", "color": "#04AA6D" },
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/reactjs-hooks/", "color": "#2F8D46" },
+              { "label": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started", "color": "#FF9500" }
+            ]},
+            { "name": "Context API & Redux Toolkit", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/reactjs-context-api/", "color": "#2F8D46" },
+              { "label": "FCC", "url": "https://www.freecodecamp.org/news/redux-toolkit-beginners-guide/", "color": "#0A0A23" }
+            ]},
+            { "name": "Performance: Memo, useMemo, Lazy", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/react-usememo-hook/", "color": "#2F8D46" }
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NEXUS/WEB/ASYNC-003",
+      "tag": "06-B · WEB DEVELOPMENT",
+      "title": "ASYNC JS & AJAX",
+      "category": "web-dev",
+      "accent": "#00FF88",
+      "icon_glow": "rgba(0,255,136,0.4)",
+      "icon_type": "async",
+      "progress": 88,
+      "pills": ["PROMISES", "FETCH API", "WEBSOCKETS"],
+      "desc": "Mastering asynchronous JavaScript — event loop mechanics, Promise chaining, Fetch API patterns and real-time WebSocket communication.",
+      "modules": [
+        {
+          "title": "ASYNC CORE",
+          "lessons": [
+            { "name": "Event Loop & Call Stack", "links": [
+              { "label": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Event_loop", "color": "#FF9500" },
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/node-js-event-loop/", "color": "#2F8D46" }
+            ]},
+            { "name": "Promise Chaining & Error Handling", "links": [
+              { "label": "W3S", "url": "https://www.w3schools.com/js/js_promise.asp", "color": "#04AA6D" },
+              { "label": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises", "color": "#FF9500" }
+            ]},
+            { "name": "Fetch API & Axios Patterns", "links": [
+              { "label": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API", "color": "#FF9500" },
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/fetch-api/", "color": "#2F8D46" }
+            ]},
+            { "name": "WebSockets & SSE Streaming", "links": [
+              { "label": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API", "color": "#FF9500" },
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/what-is-web-socket/", "color": "#2F8D46" }
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NEXUS/WEB/JQ-004",
+      "tag": "06-C · WEB DEVELOPMENT",
+      "title": "JQUERY & AJAX FRAMEWORK",
+      "category": "web-dev",
+      "accent": "#5BC0EB",
+      "icon_glow": "rgba(91,192,235,0.4)",
+      "icon_type": "jquery",
+      "progress": 58,
+      "pills": ["SELECTORS", "AJAX", "UI COMPONENTS"],
+      "desc": "jQuery selectors, interactive UI component construction and AJAX patterns — bridging legacy codebases with modern workflows.",
+      "modules": [
+        {
+          "title": "INTERACTIVE UI COMPONENTS",
+          "lessons": [
+            { "name": "jQuery Selectors & DOM Traversal", "links": [
+              { "label": "W3S", "url": "https://www.w3schools.com/jquery/default.asp", "color": "#04AA6D" },
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/jquery-tutorial/", "color": "#2F8D46" }
+            ]},
+            { "name": "Modal, Slider & Accordion Builds", "links": [
+              { "label": "W3S", "url": "https://www.w3schools.com/howto/howto_css_modals.asp", "color": "#04AA6D" },
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/how-to-create-a-modal-box-with-css-and-javascript/", "color": "#2F8D46" }
+            ]},
+            { "name": "jQuery AJAX: $.get / $.post / $.ajax", "links": [
+              { "label": "W3S", "url": "https://www.w3schools.com/jquery/jquery_ajax_intro.asp", "color": "#04AA6D" },
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/jquery-ajax/", "color": "#2F8D46" },
+              { "label": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Web/Guide/AJAX", "color": "#FF9500" }
+            ]},
+            { "name": "Plugin Architecture & $.fn Extend", "links": [
+              { "label": "GFG", "url": "https://www.geeksforgeeks.org/jquery-plugin/", "color": "#2F8D46" }
+            ]}
+          ]
+        }
+      ]
+    }
+  ]
+}

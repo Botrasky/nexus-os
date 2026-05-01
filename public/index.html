@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS // Educational OS</title>
+<meta name="description" content="NEXUS Educational OS — Founded by Vathanankbotra Dos">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+<!-- jQuery -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<!-- NEXUS Stylesheet -->
+<link rel="stylesheet" href="/assets/css/nexus.css">
+</head>
+<body>
+
+<!-- ── Custom Cursor ── -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ── Background Layers ── -->
+<div class="bg-grid"></div>
+<div class="bg-scanlines"></div>
+<div class="bg-vignette"></div>
+<canvas id="rain-canvas"></canvas>
+
+<!-- ── Tooltip ── -->
+<div class="tooltip-overlay" id="tooltip">[ CLICK TO EXPAND MODULE ]</div>
+
+<!-- ── App Wrapper ── -->
+<div class="app-wrapper">
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo-block">
+      <div class="logo-icon">
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+          <path d="M13 2L24 8V18L13 24L2 18V8L13 2Z" stroke="#00FFFF" stroke-width="1.5" fill="none"/>
+          <path d="M13 7L19 10.5V17.5L13 21L7 17.5V10.5L13 7Z" fill="rgba(0,255,255,0.15)" stroke="#00FFFF" stroke-width="1"/>
+          <circle cx="13" cy="13" r="2.5" fill="#00FFFF"/>
+        </svg>
+      </div>
+      <div>
+        <div class="logo-text glitch">NEXUS</div>
+        <div class="logo-sub">// EDUCATIONAL OPERATING SYSTEM v2.1</div>
+      </div>
+    </div>
+
+    <div class="header-stats">
+      <div class="stat-chip">
+        <span class="val" id="stat-domains">06</span>
+        <span class="lbl">DOMAINS</span>
+      </div>
+      <div class="stat-chip">
+        <span class="val" id="stat-courses">14</span>
+        <span class="lbl">COURSES</span>
+      </div>
+      <div class="stat-chip">
+        <span class="val" id="stat-modules">80+</span>
+        <span class="lbl">MODULES</span>
+      </div>
+    </div>
+
+    <div class="status-indicator">
+      <div class="status-dot"></div>
+      SYSTEM ONLINE
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <div class="hero-band">
+    <div>
+      <div class="hero-title">MASTER THE <span>FUTURE</span><br>OF TECHNOLOGY</div>
+      <div class="hero-desc" style="margin-top:10px">
+        Navigate six domain pillars — from Foundations to Deep Learning.
+        Each module engineered for system-level mastery.
+      </div>
+    </div>
+    <div class="search-bar">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <circle cx="6.5" cy="6.5" r="5" stroke="rgba(0,255,255,0.5)" stroke-width="1.5"/>
+        <line x1="10.5" y1="10.5" x2="14.5" y2="14.5" stroke="rgba(0,255,255,0.5)" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <input type="text" id="searchInput" placeholder="SEARCH MODULES..." autocomplete="off">
+    </div>
+  </div>
+
+  <!-- FILTER TABS (populated by JS) -->
+  <div class="filter-tabs" id="filter-tabs">
+    <!-- Injected by nexus.js via AJAX -->
+  </div>
+
+  <!-- MAIN CONTENT (courses rendered here by JS) -->
+  <div id="main-content">
+    <!-- Loading state shown until AJAX completes -->
+  </div>
+
+  <!-- FOOTER HUD -->
+  <div class="hud-footer">
+    <div class="hud-text">
+      NEXUS EDUCATIONAL OS // BUILD <span>2025.01.1</span> //
+      <span id="stat-courses-footer">14</span> COURSES LOADED
+    </div>
+    <div class="hud-text">
+      ARCH: <span>X86_64</span> // RENDER: <span>GPU-ACCELERATED</span> //
+      BACKEND: <span>EXPRESS + JQUERY AJAX</span>
+    </div>
+    <div class="hud-text founder-credit">
+      ◈ FOUNDED BY <span style="color:var(--cyan);text-shadow:var(--glow-md)">VATHANANKBOTRA DOS</span> ◈
+    </div>
+  </div>
+
+</div><!-- /app-wrapper -->
+
+<!-- NEXUS App Script -->
+<script src="/assets/js/nexus.js"></script>
+</body>
+</html>
